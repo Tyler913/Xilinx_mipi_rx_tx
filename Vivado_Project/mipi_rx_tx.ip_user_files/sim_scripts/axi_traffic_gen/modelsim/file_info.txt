@@ -1,0 +1,3 @@
+lib_cdc_v1_0_rfs.vhd,vhdl,lib_cdc_v1_0_3,../../../ipstatic/hdl/lib_cdc_v1_0_rfs.vhd,incdir="../../../ipstatic/hdl/src/verilog"incdir="../../../ipstatic/hdl/src/verilog"
+axi_traffic_gen.v,verilog,xil_defaultlib,../../../../../IP_Cores/axi_traffic_gen/sim/axi_traffic_gen.v,incdir="../../../ipstatic/hdl/src/verilog"incdir="../../../ipstatic/hdl/src/verilog"
+glbl.v,Verilog,xil_defaultlib,glbl.v

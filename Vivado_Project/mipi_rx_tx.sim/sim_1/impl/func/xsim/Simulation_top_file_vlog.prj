@@ -1,0 +1,7 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../mipi_rx_tx.ip_user_files/ipstatic/hdl/src/verilog" --include "../../../../../mipi_rx_tx.ip_user_files/ipstatic" --include "../../../../../mipi_rx_tx.ip_user_files/ipstatic/hdl" --include "D:/Applications/Vivado_2024.2/Vivado/2024.2/data/xilinx_vip/include" \
+"Simulation_top_file_func_impl.v" \
+"../../../../../../Simulation/Simulation_top_file.v" \
+
+# Do not sort compile order
+nosort

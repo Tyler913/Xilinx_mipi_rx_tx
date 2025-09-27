@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<Runs Version="1" Minor="0">
+	<Run Id="bd_3d81_mipi_csi2_tx_ctrl_0_0_synth_1" LaunchDir="D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/Vivado_Project/mipi_rx_tx.runs/bd_3d81_mipi_csi2_tx_ctrl_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="bd_3d81_mipi_dphy_0_0_synth_1" LaunchDir="D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/Vivado_Project/mipi_rx_tx.runs/bd_3d81_mipi_dphy_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="mipi_csi2_tx_subsystem_synth_1" LaunchDir="D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/Vivado_Project/mipi_rx_tx.runs/mipi_csi2_tx_subsystem_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado">
+		<Parent Id="bd_3d81_mipi_csi2_tx_ctrl_0_0_synth_1"/>
+		<Parent Id="bd_3d81_mipi_dphy_0_0_synth_1"/>
+	</Run>
+	<Parameters>
+		<Parameter Name="runs.monitorLSFJobs" Val="true" Type="bool"/>
+		<Parameter Name="runs.enableClusterConf" Val="true" Type="bool"/>
+		<Parameter Name="general.shortenLongPath" Val="true" Type="bool"/>
+	</Parameters>
+	<ProductInfo Name="vivado"/>
+</Runs>
+

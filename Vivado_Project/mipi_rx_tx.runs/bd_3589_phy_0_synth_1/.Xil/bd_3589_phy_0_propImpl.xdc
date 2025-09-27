@@ -1,0 +1,10 @@
+set_property SRC_FILE_INFO {cfile:d:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_0/bd_3589_phy_0_clocks.xdc rfile:../../../../IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_0/bd_3589_phy_0_clocks.xdc id:1 order:LATE scoped_inst:inst} [current_design]
+current_instance inst
+set_property src_info {type:SCOPED_XDC file:1 line:73 export:INPUT save:INPUT read:READ} [current_design]
+create_waiver -internal -scope -type CDC -id {CDC-11} -user "mipi_dphy" -tag "1088530" -description "Waiving the CDC-11 , its a condition where same flop output is going to multiple synchrzrs . As the instances are created based on conditions we cannot use same synchrizr & fan-out is bound to happen & it will not cause any functional issue as its taken care in design" -from [get_pins -hier *hs_settle_reg_axi_r2_reg[*]/C]
+set_property src_info {type:SCOPED_XDC file:1 line:74 export:INPUT save:INPUT read:READ} [current_design]
+create_waiver -internal -scope -type CDC -id {CDC-11} -user "mipi_dphy" -tag "1088530" -description "Waiving the CDC-11 , its a condition where same flop output is going to multiple synchrzrs . As the instances are created based on conditions we cannot use same synchrizr & fan-out is bound to happen & it will not cause any functional issue as its taken care in design" -from [get_pins -hier *en_hs_datapath_reg/C]
+set_property src_info {type:SCOPED_XDC file:1 line:75 export:INPUT save:INPUT read:READ} [current_design]
+create_waiver -internal -scope -type CDC -id {CDC-11} -user "mipi_dphy" -tag "1090987" -description "Waiving the CDC-11 , as there are two different cores i.e. CSI2tx/ DSI2 controller ,  DPHY and the fanout to two different synchrzers is inevitable" -from [get_pins -hier *init_done_reg/C]
+set_property src_info {type:SCOPED_XDC file:1 line:80 export:INPUT save:INPUT read:READ} [current_design]
+create_waiver -internal -scope -type CDC -id {CDC-7} -user "mipi_dphy" -tag "1149260" -description "Waiving the CDC-7 as the reset circuitary is safe by construction" -to [get_pins -hier *m_count_reg[*]/CLR]

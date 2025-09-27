@@ -1,0 +1,12 @@
+Design Route Status
+                                               :      # nets :
+   ------------------------------------------- : ----------- :
+   # of logical nets.......................... :        8631 :
+       # of nets not needing routing.......... :        2651 :
+           # of internally routed nets........ :        2583 :
+           # of nets with no loads............ :          68 :
+       # of routable nets..................... :        5980 :
+           # of fully routed nets............. :        5980 :
+       # of nets with routing errors.......... :           0 :
+   ------------------------------------------- : ----------- :
+

@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="Simulation_top_file_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="Simulation_top_file" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000000 us"></ZoomStartTime>
+      <ZoomEndTime time="8.880001 us"></ZoomEndTime>
+      <Cursor1Time time="3.310000 us"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="469"></NameColumnWidth>
+      <ValueColumnWidth column_width="217"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="29" />
+   <wvobject fp_name="/Simulation_top_file/dut/system_clock_50MHz" type="logic">
+      <obj_property name="ElementShortName">system_clock_50MHz</obj_property>
+      <obj_property name="ObjectShortName">system_clock_50MHz</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Simulation_top_file/dut/system_reset_n" type="logic">
+      <obj_property name="ElementShortName">system_reset_n</obj_property>
+      <obj_property name="ObjectShortName">system_reset_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Simulation_top_file/dut/button" type="logic">
+      <obj_property name="ElementShortName">button</obj_property>
+      <obj_property name="ObjectShortName">button</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Simulation_top_file/dut/reset_delay" type="logic">
+      <obj_property name="ElementShortName">reset_delay</obj_property>
+      <obj_property name="ObjectShortName">reset_delay</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Simulation_top_file/dut/done" type="logic">
+      <obj_property name="ElementShortName">done</obj_property>
+      <obj_property name="ObjectShortName">done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Simulation_top_file/dut/mipi_video_if_mipi_vid_di" type="array">
+      <obj_property name="ElementShortName">mipi_video_if_mipi_vid_di[5:0]</obj_property>
+      <obj_property name="ObjectShortName">mipi_video_if_mipi_vid_di[5:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Simulation_top_file/dut/mipi_video_if_mipi_vid_enable" type="logic">
+      <obj_property name="ElementShortName">mipi_video_if_mipi_vid_enable</obj_property>
+      <obj_property name="ObjectShortName">mipi_video_if_mipi_vid_enable</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Simulation_top_file/dut/mipi_video_if_mipi_vid_framenum" type="array">
+      <obj_property name="ElementShortName">mipi_video_if_mipi_vid_framenum[15:0]</obj_property>
+      <obj_property name="ObjectShortName">mipi_video_if_mipi_vid_framenum[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Simulation_top_file/dut/mipi_video_if_mipi_vid_hsync" type="logic">
+      <obj_property name="ElementShortName">mipi_video_if_mipi_vid_hsync</obj_property>
+      <obj_property name="ObjectShortName">mipi_video_if_mipi_vid_hsync</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Simulation_top_file/dut/mipi_video_if_mipi_vid_linenum" type="array">
+      <obj_property name="ElementShortName">mipi_video_if_mipi_vid_linenum[15:0]</obj_property>
+      <obj_property name="ObjectShortName">mipi_video_if_mipi_vid_linenum[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Simulation_top_file/dut/mipi_video_if_mipi_vid_pixel" type="array">
+      <obj_property name="ElementShortName">mipi_video_if_mipi_vid_pixel[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mipi_video_if_mipi_vid_pixel[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Simulation_top_file/dut/mipi_video_if_mipi_vid_vc" type="array">
+      <obj_property name="ElementShortName">mipi_video_if_mipi_vid_vc[1:0]</obj_property>
+      <obj_property name="ObjectShortName">mipi_video_if_mipi_vid_vc[1:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Simulation_top_file/dut/mipi_video_if_mipi_vid_vsync" type="logic">
+      <obj_property name="ElementShortName">mipi_video_if_mipi_vid_vsync</obj_property>
+      <obj_property name="ObjectShortName">mipi_video_if_mipi_vid_vsync</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Simulation_top_file/dut/mipi_video_if_mipi_vid_wc" type="array">
+      <obj_property name="ElementShortName">mipi_video_if_mipi_vid_wc[15:0]</obj_property>
+      <obj_property name="ObjectShortName">mipi_video_if_mipi_vid_wc[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Simulation_top_file/dut/system_rst_out_TX" type="logic">
+      <obj_property name="ElementShortName">system_rst_out_TX</obj_property>
+      <obj_property name="ObjectShortName">system_rst_out_TX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Simulation_top_file/dut/video_out_tdata" type="array">
+      <obj_property name="ElementShortName">video_out_tdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">video_out_tdata[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Simulation_top_file/dut/video_out_tdest" type="array">
+      <obj_property name="ElementShortName">video_out_tdest[9:0]</obj_property>
+      <obj_property name="ObjectShortName">video_out_tdest[9:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Simulation_top_file/dut/video_out_tlast" type="logic">
+      <obj_property name="ElementShortName">video_out_tlast</obj_property>
+      <obj_property name="ObjectShortName">video_out_tlast</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Simulation_top_file/dut/video_out_tvalid" type="logic">
+      <obj_property name="ElementShortName">video_out_tvalid</obj_property>
+      <obj_property name="ObjectShortName">video_out_tvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Simulation_top_file/dut/m_axi_lite_ch1_awready" type="logic">
+      <obj_property name="ElementShortName">m_axi_lite_ch1_awready</obj_property>
+      <obj_property name="ObjectShortName">m_axi_lite_ch1_awready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Simulation_top_file/dut/m_axi_lite_ch1_wready" type="logic">
+      <obj_property name="ElementShortName">m_axi_lite_ch1_wready</obj_property>
+      <obj_property name="ObjectShortName">m_axi_lite_ch1_wready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Simulation_top_file/dut/m_axi_lite_ch1_bvalid" type="logic">
+      <obj_property name="ElementShortName">m_axi_lite_ch1_bvalid</obj_property>
+      <obj_property name="ObjectShortName">m_axi_lite_ch1_bvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Simulation_top_file/dut/m_axi_lite_ch1_arready" type="logic">
+      <obj_property name="ElementShortName">m_axi_lite_ch1_arready</obj_property>
+      <obj_property name="ObjectShortName">m_axi_lite_ch1_arready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Simulation_top_file/dut/m_axi_lite_ch1_rvalid" type="logic">
+      <obj_property name="ElementShortName">m_axi_lite_ch1_rvalid</obj_property>
+      <obj_property name="ObjectShortName">m_axi_lite_ch1_rvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Simulation_top_file/dut/m_axi_lite_ch1_awvalid" type="logic">
+      <obj_property name="ElementShortName">m_axi_lite_ch1_awvalid</obj_property>
+      <obj_property name="ObjectShortName">m_axi_lite_ch1_awvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Simulation_top_file/dut/m_axi_lite_ch1_wvalid" type="logic">
+      <obj_property name="ElementShortName">m_axi_lite_ch1_wvalid</obj_property>
+      <obj_property name="ObjectShortName">m_axi_lite_ch1_wvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Simulation_top_file/dut/m_axi_lite_ch1_bready" type="logic">
+      <obj_property name="ElementShortName">m_axi_lite_ch1_bready</obj_property>
+      <obj_property name="ObjectShortName">m_axi_lite_ch1_bready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Simulation_top_file/dut/m_axi_lite_ch1_arvalid" type="logic">
+      <obj_property name="ElementShortName">m_axi_lite_ch1_arvalid</obj_property>
+      <obj_property name="ObjectShortName">m_axi_lite_ch1_arvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Simulation_top_file/dut/m_axi_lite_ch1_rready" type="logic">
+      <obj_property name="ElementShortName">m_axi_lite_ch1_rready</obj_property>
+      <obj_property name="ObjectShortName">m_axi_lite_ch1_rready</obj_property>
+   </wvobject>
+</wave_config>

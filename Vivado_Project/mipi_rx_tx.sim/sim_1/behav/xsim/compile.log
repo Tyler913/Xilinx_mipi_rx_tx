@@ -1,0 +1,98 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_0/bd_3589_phy_0/support/bd_3589_phy_0_support.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bd_3589_phy_0_support
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_0/bd_3589_phy_0_c1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bd_3589_phy_0_c1
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_0/bd_3589_phy_0_core.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bd_3589_phy_0_core
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_0/bd_3589_phy_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bd_3589_phy_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_1/bd_3589_rx_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bd_3589_rx_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/ip_0/sim/bd_3589_vfb_0_0_axisswitch.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bd_3589_vfb_0_0_axisswitch
+WARNING: [VRFC 10-8772] attribute 'X_INTERFACE_MODE' is already specified; last one will take precedence [D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/ip_0/sim/bd_3589_vfb_0_0_axisswitch.v:103]
+WARNING: [VRFC 10-8772] attribute 'X_INTERFACE_PARAMETER' is already specified; last one will take precedence [D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/ip_0/sim/bd_3589_vfb_0_0_axisswitch.v:104]
+WARNING: [VRFC 10-8772] attribute 'X_INTERFACE_MODE' is already specified; last one will take precedence [D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/ip_0/sim/bd_3589_vfb_0_0_axisswitch.v:105]
+WARNING: [VRFC 10-8772] attribute 'X_INTERFACE_PARAMETER' is already specified; last one will take precedence [D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/ip_0/sim/bd_3589_vfb_0_0_axisswitch.v:106]
+WARNING: [VRFC 10-8772] attribute 'X_INTERFACE_MODE' is already specified; last one will take precedence [D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/ip_0/sim/bd_3589_vfb_0_0_axisswitch.v:107]
+WARNING: [VRFC 10-8772] attribute 'X_INTERFACE_PARAMETER' is already specified; last one will take precedence [D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/ip_0/sim/bd_3589_vfb_0_0_axisswitch.v:108]
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/ip_1/sim/bd_3589_vfb_0_0_sli.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bd_3589_vfb_0_0_sli
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/ip_2/sim/bd_3589_vfb_0_0_slo.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bd_3589_vfb_0_0_slo
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/bd_3589_vfb_0_0/src/verilog/bd_3589_vfb_0_0_fifo.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bd_3589_vfb_0_0_fifo
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/bd_3589_vfb_0_0/src/verilog/bd_3589_vfb_0_0_axis_ycomp_dconverter.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bd_3589_vfb_0_0_axis_ycomp_dconverter
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/bd_3589_vfb_0_0/src/verilog/bd_3589_vfb_0_0_fifo_ycomp.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bd_3589_vfb_0_0_fifo_ycomp
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/bd_3589_vfb_0_0/src/verilog/bd_3589_vfb_0_0_YUV420_DT_Demux.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bd_3589_vfb_0_0_YUV420_DT_Demux
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/bd_3589_vfb_0_0/src/verilog/bd_3589_vfb_0_0_YUV420_DT_Mux.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bd_3589_vfb_0_0_YUV420_DT_Mux
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/bd_3589_vfb_0_0/src/verilog/bd_3589_vfb_0_0_YUV420_vc4_mux.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bd_3589_vfb_0_0_YUV420_vc4_mux
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/bd_3589_vfb_0_0/src/verilog/bd_3589_vfb_0_0_YUV420_vc4_demux.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bd_3589_vfb_0_0_YUV420_vc4_demux
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/bd_3589_vfb_0_0/src/verilog/bd_3589_vfb_0_0_YUV420_vc16_mux.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bd_3589_vfb_0_0_YUV420_vc16_mux
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/bd_3589_vfb_0_0/src/verilog/bd_3589_vfb_0_0_YUV420_vc16_demux.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bd_3589_vfb_0_0_YUV420_vc16_demux
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/bd_3589_vfb_0_0/src/verilog/bd_3589_vfb_0_0_fifo_yuv.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bd_3589_vfb_0_0_fifo_yuv
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/bd_3589_vfb_0_0/src/verilog/bd_3589_vfb_0_0_fifo_sb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bd_3589_vfb_0_0_fifo_sb
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/bd_3589_vfb_0_0/src/verilog/bd_3589_vfb_0_0_axis_dconverter.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bd_3589_vfb_0_0_axis_dconverter
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/bd_3589_vfb_0_0_core.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bd_3589_vfb_0_0_core
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/bd_3589_vfb_0_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bd_3589_vfb_0_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_rx_subsystem/bd_0/sim/bd_3589.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bd_3589
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_rx_subsystem/sim/mipi_csi2_rx_subsystem.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mipi_csi2_rx_subsystem
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_tx_subsystem/bd_0/ip/ip_0/bd_3d81_mipi_csi2_tx_ctrl_0_0_core.v" into library xil_defaultlib
+WARNING: [VRFC 10-9157] macro 'XPM_CDC_MTBF_FFS' is redefined [../../../../mipi_rx_tx.ip_user_files/ipstatic/hdl/src/verilog/mipi_csi2_tx_ctrl_v1_0_6_defines.v:61]
+INFO: [VRFC 10-311] analyzing module bd_3d81_mipi_csi2_tx_ctrl_0_0_core
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_tx_subsystem/bd_0/ip/ip_0/bd_3d81_mipi_csi2_tx_ctrl_0_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bd_3d81_mipi_csi2_tx_ctrl_0_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_tx_subsystem/bd_0/ip/ip_1/ip_0/bd_3d81_mipi_dphy_0_0_clock_module_tx_clk_wiz.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bd_3d81_mipi_dphy_0_0_clock_module_tx_clk_wiz
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_tx_subsystem/bd_0/ip/ip_1/ip_0/bd_3d81_mipi_dphy_0_0_clock_module_tx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bd_3d81_mipi_dphy_0_0_clock_module_tx
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_tx_subsystem/bd_0/ip/ip_1/bd_3d81_mipi_dphy_0_0/support/bd_3d81_mipi_dphy_0_0_support.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bd_3d81_mipi_dphy_0_0_support
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_tx_subsystem/bd_0/ip/ip_1/bd_3d81_mipi_dphy_0_0/support/bd_3d81_mipi_dphy_0_0_clock_module.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bd_3d81_mipi_dphy_0_0_clock_module
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_tx_subsystem/bd_0/ip/ip_1/bd_3d81_mipi_dphy_0_0_c1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bd_3d81_mipi_dphy_0_0_c1
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_tx_subsystem/bd_0/ip/ip_1/bd_3d81_mipi_dphy_0_0_core.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bd_3d81_mipi_dphy_0_0_core
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_tx_subsystem/bd_0/ip/ip_1/bd_3d81_mipi_dphy_0_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bd_3d81_mipi_dphy_0_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_tx_subsystem/bd_0/sim/bd_3d81.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bd_3d81
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/mipi_csi2_tx_subsystem/sim/mipi_csi2_tx_subsystem.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mipi_csi2_tx_subsystem
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/axi_traffic_gen/sim/axi_traffic_gen.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axi_traffic_gen
+WARNING: [VRFC 10-9277] overflow of 32-bit signed integer 4294967280; using -16 instead [D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/axi_traffic_gen/sim/axi_traffic_gen.v:188]
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/clk_wiz/clk_wiz_clk_wiz.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module clk_wiz_clk_wiz
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/IP_Cores/clk_wiz/clk_wiz.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module clk_wiz
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/RTL/axi_traffic_generator.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axi_traffic_generator
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/RTL/clock_wizard.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module clock_wizard
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/RTL/frame_generator.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module frame_generator
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/RTL/mipi_rx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mipi_rx
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/RTL/mipi_tx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mipi_tx
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/RTL/top_file.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module top_file
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/TylerHong/Development/GitHub_Project/FPGA/Mipi_RX_TX_Loop/Simulation/Simulation_top_file.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Simulation_top_file

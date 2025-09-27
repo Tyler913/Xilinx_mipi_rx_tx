@@ -1,0 +1,100 @@
+// Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+// Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+// --------------------------------------------------------------------------------
+// Tool Version: Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
+// Date        : Sat Sep 20 00:21:58 2025
+// Host        : Tyler running 64-bit major release  (build 9200)
+// Command     : write_verilog -force -mode synth_stub -rename_top bd_3d81_mipi_dphy_0_0 -prefix
+//               bd_3d81_mipi_dphy_0_0_ bd_3d81_mipi_dphy_0_0_stub.v
+// Design      : bd_3d81_mipi_dphy_0_0
+// Purpose     : Stub declaration of top-level module interface
+// Device      : xc7a35tfgg484-2
+// --------------------------------------------------------------------------------
+
+// This empty module with port declaration file causes synthesis tools to infer a black box for IP.
+// The synthesis directives are for Synopsys Synplify support to prevent IO buffer insertion.
+// Please paste the declaration into a Verilog source file or add the file as an additional source.
+(* C_CAL_MODE = "FIXED" *) (* C_DIV4_CLK_PERIOD = "10.000000" *) (* C_DPHY_LANES = "2" *) 
+(* C_DPHY_MODE = "MASTER" *) (* C_EN_DEBUG_REGS = "0" *) (* C_EN_DEBUG_TX_CALIB = "0" *) 
+(* C_EN_EXT_TAP = "0" *) (* C_EN_REG_IF = "0" *) (* C_EN_SSC = "0" *) 
+(* C_EN_TIMEOUT_REGS = "0" *) (* C_ESC_CLK_PERIOD = "100.000000" *) (* C_ESC_TIMEOUT = "25600" *) 
+(* C_EXAMPLE_SIMULATION = "true" *) (* C_HS_LINE_RATE = "800" *) (* C_HS_TIMEOUT = "65541" *) 
+(* C_IDLY_TAP = "0" *) (* C_LPX_PERIOD = "50" *) (* C_RCVE_DESKEW_SEQ = "false" *) 
+(* C_SKEWCAL_FIRST_TIME = "4096" *) (* C_SKEWCAL_PERIODIC_TIME = "128" *) (* C_STABLE_CLK_PERIOD = "5.000000" *) 
+(* C_TXPLL_CLKIN_PERIOD = "8.000000" *) (* C_WAKEUP = "1100" *) (* C_XMIT_FIRST_DESKEW_SEQ = "false" *) 
+(* C_XMIT_PERIODIC_DESKEW_SEQ = "false" *) (* DPHY_PRESET = "None" *) (* DowngradeIPIdentifiedWarnings = "yes" *) 
+(* MTBF_SYNC_STAGES = "3" *) (* SUPPORT_LEVEL = "1" *) 
+module bd_3d81_mipi_dphy_0_0(core_clk, core_rst, txclkesc_out, txbyteclkhs, 
+  oserdes_clkdiv_out, oserdes_clk_out, oserdes_clk90_out, mmcm_lock_out, system_rst_out, 
+  init_done, cl_txclkactivehs, cl_txrequesths, cl_stopstate, cl_enable, cl_txulpsclk, 
+  cl_txulpsexit, cl_ulpsactivenot, dl0_txdatahs, dl0_txrequesths, dl0_txreadyhs, 
+  dl0_forcetxstopmode, dl0_stopstate, dl0_enable, dl0_txrequestesc, dl0_txlpdtesc, 
+  dl0_txulpsexit, dl0_ulpsactivenot, dl0_txulpsesc, dl0_txtriggeresc, dl0_txdataesc, 
+  dl0_txvalidesc, dl0_txreadyesc, dl1_txdatahs, dl1_txrequesths, dl1_txreadyhs, 
+  dl1_forcetxstopmode, dl1_stopstate, dl1_enable, dl1_txrequestesc, dl1_txlpdtesc, 
+  dl1_txulpsexit, dl1_ulpsactivenot, dl1_txulpsesc, dl1_txtriggeresc, dl1_txdataesc, 
+  dl1_txvalidesc, dl1_txreadyesc, clk_hs_txp, clk_hs_txn, data_hs_txp, data_hs_txn, clk_lp_txp, 
+  clk_lp_txn, data_lp_txp, data_lp_txn)
+/* synthesis syn_black_box black_box_pad_pin="core_rst,mmcm_lock_out,system_rst_out,init_done,cl_txclkactivehs,cl_txrequesths,cl_stopstate,cl_enable,cl_txulpsclk,cl_txulpsexit,cl_ulpsactivenot,dl0_txdatahs[7:0],dl0_txrequesths,dl0_txreadyhs,dl0_forcetxstopmode,dl0_stopstate,dl0_enable,dl0_txrequestesc,dl0_txlpdtesc,dl0_txulpsexit,dl0_ulpsactivenot,dl0_txulpsesc,dl0_txtriggeresc[3:0],dl0_txdataesc[7:0],dl0_txvalidesc,dl0_txreadyesc,dl1_txdatahs[7:0],dl1_txrequesths,dl1_txreadyhs,dl1_forcetxstopmode,dl1_stopstate,dl1_enable,dl1_txrequestesc,dl1_txlpdtesc,dl1_txulpsexit,dl1_ulpsactivenot,dl1_txulpsesc,dl1_txtriggeresc[3:0],dl1_txdataesc[7:0],dl1_txvalidesc,dl1_txreadyesc,clk_hs_txp,clk_hs_txn,data_hs_txp[1:0],data_hs_txn[1:0],clk_lp_txp,clk_lp_txn,data_lp_txp[1:0],data_lp_txn[1:0]" */
+/* synthesis syn_force_seq_prim="core_clk" */
+/* synthesis syn_force_seq_prim="txclkesc_out" */
+/* synthesis syn_force_seq_prim="txbyteclkhs" */
+/* synthesis syn_force_seq_prim="oserdes_clkdiv_out" */
+/* synthesis syn_force_seq_prim="oserdes_clk_out" */
+/* synthesis syn_force_seq_prim="oserdes_clk90_out" */;
+  input core_clk /* synthesis syn_isclock = 1 */;
+  input core_rst;
+  output txclkesc_out /* synthesis syn_isclock = 1 */;
+  output txbyteclkhs /* synthesis syn_isclock = 1 */;
+  output oserdes_clkdiv_out /* synthesis syn_isclock = 1 */;
+  output oserdes_clk_out /* synthesis syn_isclock = 1 */;
+  output oserdes_clk90_out /* synthesis syn_isclock = 1 */;
+  output mmcm_lock_out;
+  output system_rst_out;
+  output init_done;
+  output cl_txclkactivehs;
+  input cl_txrequesths;
+  output cl_stopstate;
+  input cl_enable;
+  input cl_txulpsclk;
+  input cl_txulpsexit;
+  output cl_ulpsactivenot;
+  input [7:0]dl0_txdatahs;
+  input dl0_txrequesths;
+  output dl0_txreadyhs;
+  input dl0_forcetxstopmode;
+  output dl0_stopstate;
+  input dl0_enable;
+  input dl0_txrequestesc;
+  input dl0_txlpdtesc;
+  input dl0_txulpsexit;
+  output dl0_ulpsactivenot;
+  input dl0_txulpsesc;
+  input [3:0]dl0_txtriggeresc;
+  input [7:0]dl0_txdataesc;
+  input dl0_txvalidesc;
+  output dl0_txreadyesc;
+  input [7:0]dl1_txdatahs;
+  input dl1_txrequesths;
+  output dl1_txreadyhs;
+  input dl1_forcetxstopmode;
+  output dl1_stopstate;
+  input dl1_enable;
+  input dl1_txrequestesc;
+  input dl1_txlpdtesc;
+  input dl1_txulpsexit;
+  output dl1_ulpsactivenot;
+  input dl1_txulpsesc;
+  input [3:0]dl1_txtriggeresc;
+  input [7:0]dl1_txdataesc;
+  input dl1_txvalidesc;
+  output dl1_txreadyesc;
+  output clk_hs_txp;
+  output clk_hs_txn;
+  output [1:0]data_hs_txp;
+  output [1:0]data_hs_txn;
+  output clk_lp_txp;
+  output clk_lp_txn;
+  output [1:0]data_lp_txp;
+  output [1:0]data_lp_txn;
+endmodule

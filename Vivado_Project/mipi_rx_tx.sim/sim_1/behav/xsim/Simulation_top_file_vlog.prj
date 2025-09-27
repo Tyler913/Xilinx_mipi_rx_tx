@@ -1,0 +1,53 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../mipi_rx_tx.ip_user_files/ipstatic/hdl/src/verilog" --include "../../../../mipi_rx_tx.ip_user_files/ipstatic" --include "../../../../mipi_rx_tx.ip_user_files/ipstatic/hdl" --include "D:/Applications/Vivado_2024.2/Vivado/2024.2/data/xilinx_vip/include" \
+"../../../../../IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_0/bd_3589_phy_0/support/bd_3589_phy_0_support.v" \
+"../../../../../IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_0/bd_3589_phy_0_c1.v" \
+"../../../../../IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_0/bd_3589_phy_0_core.v" \
+"../../../../../IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_0/bd_3589_phy_0.v" \
+"../../../../../IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_1/bd_3589_rx_0.v" \
+"../../../../../IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/ip_0/sim/bd_3589_vfb_0_0_axisswitch.v" \
+"../../../../../IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/ip_1/sim/bd_3589_vfb_0_0_sli.v" \
+"../../../../../IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/ip_2/sim/bd_3589_vfb_0_0_slo.v" \
+"../../../../../IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/bd_3589_vfb_0_0/src/verilog/bd_3589_vfb_0_0_fifo.v" \
+"../../../../../IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/bd_3589_vfb_0_0/src/verilog/bd_3589_vfb_0_0_axis_ycomp_dconverter.v" \
+"../../../../../IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/bd_3589_vfb_0_0/src/verilog/bd_3589_vfb_0_0_fifo_ycomp.v" \
+"../../../../../IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/bd_3589_vfb_0_0/src/verilog/bd_3589_vfb_0_0_YUV420_DT_Demux.v" \
+"../../../../../IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/bd_3589_vfb_0_0/src/verilog/bd_3589_vfb_0_0_YUV420_DT_Mux.v" \
+"../../../../../IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/bd_3589_vfb_0_0/src/verilog/bd_3589_vfb_0_0_YUV420_vc4_mux.v" \
+"../../../../../IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/bd_3589_vfb_0_0/src/verilog/bd_3589_vfb_0_0_YUV420_vc4_demux.v" \
+"../../../../../IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/bd_3589_vfb_0_0/src/verilog/bd_3589_vfb_0_0_YUV420_vc16_mux.v" \
+"../../../../../IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/bd_3589_vfb_0_0/src/verilog/bd_3589_vfb_0_0_YUV420_vc16_demux.v" \
+"../../../../../IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/bd_3589_vfb_0_0/src/verilog/bd_3589_vfb_0_0_fifo_yuv.v" \
+"../../../../../IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/bd_3589_vfb_0_0/src/verilog/bd_3589_vfb_0_0_fifo_sb.v" \
+"../../../../../IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/bd_3589_vfb_0_0/src/verilog/bd_3589_vfb_0_0_axis_dconverter.v" \
+"../../../../../IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/bd_3589_vfb_0_0_core.v" \
+"../../../../../IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_2/bd_3589_vfb_0_0.v" \
+"../../../../../IP_Cores/mipi_csi2_rx_subsystem/bd_0/sim/bd_3589.v" \
+"../../../../../IP_Cores/mipi_csi2_rx_subsystem/sim/mipi_csi2_rx_subsystem.v" \
+"../../../../../IP_Cores/mipi_csi2_tx_subsystem/bd_0/ip/ip_0/bd_3d81_mipi_csi2_tx_ctrl_0_0_core.v" \
+"../../../../../IP_Cores/mipi_csi2_tx_subsystem/bd_0/ip/ip_0/bd_3d81_mipi_csi2_tx_ctrl_0_0.v" \
+"../../../../../IP_Cores/mipi_csi2_tx_subsystem/bd_0/ip/ip_1/ip_0/bd_3d81_mipi_dphy_0_0_clock_module_tx_clk_wiz.v" \
+"../../../../../IP_Cores/mipi_csi2_tx_subsystem/bd_0/ip/ip_1/ip_0/bd_3d81_mipi_dphy_0_0_clock_module_tx.v" \
+"../../../../../IP_Cores/mipi_csi2_tx_subsystem/bd_0/ip/ip_1/bd_3d81_mipi_dphy_0_0/support/bd_3d81_mipi_dphy_0_0_support.v" \
+"../../../../../IP_Cores/mipi_csi2_tx_subsystem/bd_0/ip/ip_1/bd_3d81_mipi_dphy_0_0/support/bd_3d81_mipi_dphy_0_0_clock_module.v" \
+"../../../../../IP_Cores/mipi_csi2_tx_subsystem/bd_0/ip/ip_1/bd_3d81_mipi_dphy_0_0_c1.v" \
+"../../../../../IP_Cores/mipi_csi2_tx_subsystem/bd_0/ip/ip_1/bd_3d81_mipi_dphy_0_0_core.v" \
+"../../../../../IP_Cores/mipi_csi2_tx_subsystem/bd_0/ip/ip_1/bd_3d81_mipi_dphy_0_0.v" \
+"../../../../../IP_Cores/mipi_csi2_tx_subsystem/bd_0/sim/bd_3d81.v" \
+"../../../../../IP_Cores/mipi_csi2_tx_subsystem/sim/mipi_csi2_tx_subsystem.v" \
+"../../../../../IP_Cores/axi_traffic_gen/sim/axi_traffic_gen.v" \
+"../../../../../IP_Cores/clk_wiz/clk_wiz_clk_wiz.v" \
+"../../../../../IP_Cores/clk_wiz/clk_wiz.v" \
+"../../../../../RTL/axi_traffic_generator.v" \
+"../../../../../RTL/clock_wizard.v" \
+"../../../../../RTL/frame_generator.v" \
+"../../../../../RTL/mipi_rx.v" \
+"../../../../../RTL/mipi_tx.v" \
+"../../../../../RTL/top_file.v" \
+"../../../../../Simulation/Simulation_top_file.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

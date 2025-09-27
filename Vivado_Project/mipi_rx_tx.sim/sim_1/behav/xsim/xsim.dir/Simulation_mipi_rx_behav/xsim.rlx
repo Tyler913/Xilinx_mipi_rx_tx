@@ -1,0 +1,12 @@
+
+{ 
+    crc :  13545202766994146946  , 
+    ccp_crc :  0  , 
+    cmdline : " --incr --debug typical --relax --mt 2 -L xil_defaultlib -L mipi_dphy_v4_3_13 -L mipi_csi2_rx_ctrl_v1_0_11 -L axis_infrastructure_v1_1_1 -L axis_register_slice_v1_1_33 -L axis_switch_v1_1_33 -L vfb_v1_0_27 -L lib_cdc_v1_0_3 -L proc_sys_reset_v5_0_16 -L uvm -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot Simulation_mipi_rx_behav xil_defaultlib.Simulation_mipi_rx xil_defaultlib.glbl" , 
+    buildDate : "Nov  8 2024" , 
+    buildTime : "22:36:57" , 
+    linkCmd : "D:\\Applications\\Vivado_2024.2\\Vivado\\2024.2\\data\\..\\tps\\mingw\\6.2.0\\win64.o\\nt\\bin\\gcc.exe -Wa,-W  -O -Wl,--stack,104857600 -o \"xsim.dir/Simulation_mipi_rx_behav/xsimk.exe\"   \"xsim.dir/Simulation_mipi_rx_behav/obj/xsim_0.win64.obj\" \"xsim.dir/Simulation_mipi_rx_behav/obj/xsim_1.win64.obj\" -L\"D:\\Applications\\Vivado_2024.2\\Vivado\\2024.2\\lib\\win64.o\" -lxv_simulator_kernel   -lxv_simbridge_kernel" , 
+    aggregate_nets : 
+    [ 
+    ] 
+} 

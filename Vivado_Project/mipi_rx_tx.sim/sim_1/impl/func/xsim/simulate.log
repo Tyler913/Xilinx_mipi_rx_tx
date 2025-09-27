@@ -1,0 +1,11 @@
+Time resolution is 1 ps
+=====================================================
+Starting Testbench for top_file
+Time: 0 ns
+=====================================================
+[0 ns] System is in reset.
+[190000 ns] System reset released.
+[290000 ns] Simulating button press to start core logic...
+[690000 ns] Button released. Core logic should be active now.
+[690000 ns] Waiting for AXI traffic generator to complete (led == 1)...
+INFO: xsimkernel Simulation Memory Usage: 73908 KB (Peak: 73908 KB), Simulation CPU Usage: 61983 ms

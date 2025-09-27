@@ -1,0 +1,1 @@
+vopt -l elaborate.log +acc=npr -suppress 10016  -L xil_defaultlib -L xilinx_vip -L xpm -L mipi_csi2_tx_ctrl_v1_0_6 -L mipi_dphy_v4_3_13 -L unisims_ver -L unimacro_ver -L secureip -work xil_defaultlib xil_defaultlib.mipi_csi2_tx_subsystem xil_defaultlib.glbl -o mipi_csi2_tx_subsystem_opt

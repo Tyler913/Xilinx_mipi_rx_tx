@@ -1,0 +1,7 @@
+verilog xil_defaultlib --include "../../../ipstatic/hdl/src/verilog" \
+"../../../../../IP_Cores/axi_traffic_gen/sim/axi_traffic_gen.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

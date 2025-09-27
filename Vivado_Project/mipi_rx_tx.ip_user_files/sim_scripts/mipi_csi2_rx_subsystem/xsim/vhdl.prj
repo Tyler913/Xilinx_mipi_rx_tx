@@ -1,0 +1,5 @@
+vhdl xil_defaultlib  \
+"../../../../../IP_Cores/mipi_csi2_rx_subsystem/bd_0/ip/ip_3/sim/bd_3589_r_sync_0.vhd" \
+
+# Do not sort compile order
+nosort
